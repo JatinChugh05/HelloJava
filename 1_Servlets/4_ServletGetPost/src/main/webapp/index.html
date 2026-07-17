@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Second Web Application</title>
+</head>
+
+<body bgcolor="cyan" style="align-content: center">
+
+    <h1>Welcome to our Second Webapp with dynamic response</h1>
+    <h2>Kindly Register to proceed further!</h2>
+
+    
+	<!-- here we are using the do get method or without mentioning any of the method that's the user name and city is shown in the URL when we try to submit  -->
+	<!-- This is what we get http://localhost:8080/4_ServletGetPost/ServletApp?uname=Rohan&ucity=Pune-->
+	<!-- Now if we have to enter and login credentials etc then we can use the do Post() method -->
+	<!-- Now see there isn't any user data shown in the URL which is more safer option for us http://localhost:8080/4_ServletGetPost/ServletApp -->
+	
+    <form method="post" action="./ServletApp" >
+
+        <table>
+
+            <tr>
+                <td>User Name</td>
+                <td><input type="text" name="uname"></td>
+            </tr>
+
+            <tr>
+                <td>User City</td>
+                <td><input type="text" name="ucity"></td>
+            </tr>
+            
+            <tr> 
+                <td> <input type = "submit" value= "SignUp"> </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</body>
+</html>

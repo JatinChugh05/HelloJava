@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Second Web Application With Dynamic Response</title>
+</head>
+ <body bgcolor = 'cyan' style = "align-content :center">
+
+       <h1>Welcome to our Second WebApp</h1>
+       <h2>Kindly Register to proceed further!</h2>
+
+<form method = "post" action="./firstServlet"> 
+<!-- now after clicking on submit my data will go to the Servlet which we mentioned above,and based on that the response will generated -->
+
+    <table>
+
+        <tr>
+            <td>User Name</td>
+            <td><input type="text" name="uname"></td>
+        </tr>
+
+        <tr>
+            <td>User City</td>
+            <td><input type="text" name="ucity"></td>
+        </tr>
+
+        <tr>
+            <td><input type="submit" value="SignUp"></td>
+        </tr>
+
+    </table>
+    
+</form>
+        
+</body>
+</html>
